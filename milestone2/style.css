@@ -1,0 +1,56 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #0f172a;
+  font-family: Arial, sans-serif;
+  color: #f8fafc;
+  padding: 20px;
+}
+
+.clock-container {
+  background-color: #1e293b;
+  padding: 36px 48px;
+  border-radius: 12px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35);
+  text-align: center;
+}
+
+.clock-title {
+  font-size: 18px;
+  color: #94a3b8;
+  margin-bottom: 14px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.clock-display {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 56px;
+  font-weight: bold;
+  color: #38bdf8;
+  letter-spacing: 3px;
+}
+
+.date-display {
+  margin-top: 12px;
+  font-size: 16px;
+  color: #cbd5e1;
+}
+
+@media (max-width: 480px) {
+  .clock-container {
+    padding: 28px 24px;
+  }
+
+  .clock-display {
+    font-size: 40px;
+  }
+}
