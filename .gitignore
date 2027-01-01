@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+venv/
+.venv/
+
+# Environment & Secrets
+.env
+.env.local
+*.pem
+*.key
+
+# Build & Output
+dist/
+build/
+out/
+*.log
+
+# OS & Editor Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
